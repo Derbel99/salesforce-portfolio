@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Custom LWC Component Library",
+      "description": "Built 15+ reusable Lightning Web Components with documentation",
+      "categories": ["lwc", "javascript"],
+      "technologies": ["LWC", "JavaScript", "CSS3", "Apex"],
+      "icon": "⚡",
+      "metrics": {
+        "users_impacted": 500,
+        "performance_gain": "35%",
+        "time_saved": "120 hours"
+      },
+      "github": "https://github.com",
+      "demo": "https://example.com"
+    },
+    {
+      "id": "project-2",
+      "title": "Salesforce Automation Workflows",
+      "description": "Automated workflows saving 200+ hours annually",
+      "categories": ["automation", "apex"],
+      "technologies": ["Flow", "Process Builder", "Apex Triggers"],
+      "icon": "🔄",
+      "metrics": {
+        "hours_saved": 200,
+        "error_reduction": "95%",
+        "uptime": "99.9%"
+      },
+      "github": "https://github.com",
+      "demo": "https://example.com"
+    }
+  ]
+}

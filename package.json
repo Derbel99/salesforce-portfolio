@@ -1,0 +1,27 @@
+{
+  "name": "salesforce-developer-portfolio",
+  "version": "1.0.0",
+  "description": "Modern Salesforce developer portfolio website with LWC, Apex, and automation expertise",
+  "main": "index.html",
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/input.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./css/input.css -o ./css/tailwind.css --watch",
+    "dev": "npm run watch:css",
+    "build": "npm run build:css",
+    "deploy": "npm run build && git add . && git commit -m 'Deploy portfolio update' && git push origin main"
+  },
+  "keywords": [
+    "portfolio",
+    "salesforce",
+    "developer",
+    "lwc",
+    "apex"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8.4.32",
+    "autoprefixer": "^10.4.16"
+  }
+}

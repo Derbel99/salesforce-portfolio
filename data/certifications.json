@@ -1,0 +1,40 @@
+{
+  "certifications": [
+    {
+      "id": "cert-1",
+      "name": "Salesforce Administrator",
+      "organization": "Salesforce",
+      "date": "2020-05",
+      "credentialId": "SF-2020-ADMIN-12345",
+      "verifyUrl": "https://trailhead.salesforce.com",
+      "description": "Comprehensive knowledge of Salesforce platform administration and configuration",
+      "icon": "📋",
+      "isActive": true,
+      "renewalDate": "2025-05"
+    },
+    {
+      "id": "cert-2",
+      "name": "Salesforce Platform Developer I",
+      "organization": "Salesforce",
+      "date": "2021-08",
+      "credentialId": "SF-2021-PDI-67890",
+      "verifyUrl": "https://trailhead.salesforce.com",
+      "description": "Advanced Apex development and Salesforce customization expertise",
+      "icon": "💻",
+      "isActive": true,
+      "renewalDate": "2024-08"
+    },
+    {
+      "id": "cert-3",
+      "name": "Salesforce Lightning Web Components",
+      "organization": "Salesforce",
+      "date": "2023-03",
+      "credentialId": "SF-2023-LWC-11111",
+      "verifyUrl": "https://trailhead.salesforce.com",
+      "description": "Specialization in Lightning Web Components and modern JavaScript",
+      "icon": "⚡",
+      "isActive": true,
+      "renewalDate": "2026-03"
+    }
+  ]
+}

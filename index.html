@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Salesforce Developer Portfolio - LWC, Apex & Automation Expert showcasing modern Salesforce solutions">
+    <meta name="keywords" content="Salesforce, Developer, LWC, Apex, Portfolio">
+    <meta name="author" content="Your Name">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Salesforce Developer Portfolio">
+    <meta property="og:description" content="Modern Salesforce solutions with LWC, Apex, and Automation expertise">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:image" content="https://yourdomain.com/assets/images/hero/og-image.png">
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Salesforce Developer Portfolio">
+    <meta name="twitter:description" content="Explore my Salesforce projects, certifications, and expertise">
+
+    <title>Salesforce Developer Portfolio | LWC & Apex Expert</title>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230B385B' width='100' height='100'/><text x='50' y='50' font-size='60' fill='white' text-anchor='middle' dominant-baseline='central' font-weight='bold'>SF</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white dark:bg-neutral-900 shadow-md z-50 transition-colors duration-300">
+        <div class="section-container">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2 hover:opacity-75 transition-opacity">
+                    <div class="w-8 h-8 bg-primary-500 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">SF</span>
+                    </div>
+                    <span class="font-bold text-lg text-neutral-900 dark:text-white hidden sm:inline">Salesforce Dev</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="pages/about.html" class="nav-link">About</a>
+                    <a href="pages/projects.html" class="nav-link">Projects</a>
+                    <a href="pages/certifications.html" class="nav-link">Certifications</a>
+                    <a href="pages/contact.html" class="nav-link">Contact</a>
+                </div>
+
+                <!-- Dark Mode Toggle & Mobile Menu -->
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-lg bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors">
+                        <svg id="sun-icon" class="w-5 h-5 text-yellow-500 hidden" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="5"/><path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m2.12 2.12l4.24 4.24M1 12h6m6 0h6m-15.78 7.78l4.24-4.24m2.12-2.12l4.24-4.24"/>
+                        </svg>
+                        <svg id="moon-icon" class="w-5 h-5 text-gray-600" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+
+                    <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-neutral-100 dark:hover:bg-neutral-800">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-neutral-200 dark:border-neutral-700 mt-4">
+                <a href="index.html" class="block py-2 nav-link active">Home</a>
+                <a href="pages/about.html" class="block py-2 nav-link">About</a>
+                <a href="pages/projects.html" class="block py-2 nav-link">Projects</a>
+                <a href="pages/certifications.html" class="block py-2 nav-link">Certifications</a>
+                <a href="pages/contact.html" class="block py-2 nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content (top padding to account for fixed nav) -->
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="hero-background py-20 md:py-32 relative">
+            <div class="section-container">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <!-- Hero Content -->
+                    <div class="animate-slide-up">
+                        <div class="mb-6">
+                            <span class="text-accent-500 font-semibold text-lg">Welcome 👋</span>
+                        </div>
+                        <h1 class="text-5xl md:text-6xl font-bold mb-6 text-gradient">
+                            Salesforce Developer
+                        </h1>
+                        <p class="text-xl text-neutral-700 dark:text-neutral-300 mb-8 leading-relaxed">
+                            Expert in <strong>Lightning Web Components</strong>, <strong>Apex</strong>, and <strong>Salesforce Automation</strong>. Building modern, scalable solutions for enterprise Salesforce platforms.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a href="pages/projects.html" class="btn-primary text-center">View My Projects</a>
+                            <a href="pages/contact.html" class="btn-secondary text-center">Get In Touch</a>
+                        </div>
+                        <div class="mt-12 flex gap-6">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-neutral-600 dark:text-neutral-400 hover:text-primary-500 dark:hover:text-accent-400 transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-neutral-600 dark:text-neutral-400 hover:text-primary-500 dark:hover:text-accent-400 transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                            </a>
+                            <a href="mailto:your.email@example.com" class="text-neutral-600 dark:text-neutral-400 hover:text-primary-500 dark:hover:text-accent-400 transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Hero Image -->
+                    <div class="hidden md:flex justify-center animate-fade-in animation-delay-200">
+                        <div class="w-96 h-96 bg-gradient-to-br from-accent-500 to-primary-500 rounded-2xl flex items-center justify-center text-white text-6xl font-bold shadow-2xl">
+                            <div class="text-center">
+                                <div class="text-7xl mb-4">☁️</div>
+                                <p class="text-2xl">Salesforce</p>
+                                <p class="text-xl mt-2">Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stats Section -->
+        <section class="py-16 bg-neutral-50 dark:bg-neutral-800">
+            <div class="section-container">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="animate-fade-in animation-delay-100">
+                        <div class="text-3xl md:text-4xl font-bold text-primary-500">5+</div>
+                        <p class="text-neutral-600 dark:text-neutral-400 mt-2">Years Experience</p>
+                    </div>
+                    <div class="animate-fade-in animation-delay-200">
+                        <div class="text-3xl md:text-4xl font-bold text-accent-500">50+</div>
+                        <p class="text-neutral-600 dark:text-neutral-400 mt-2">Projects Delivered</p>
+                    </div>
+                    <div class="animate-fade-in animation-delay-300">
+                        <div class="text-3xl md:text-4xl font-bold text-success">3</div>
+                        <p class="text-neutral-600 dark:text-neutral-400 mt-2">Certifications</p>
+                    </div>
+                    <div class="animate-fade-in animation-delay-400">
+                        <div class="text-3xl md:text-4xl font-bold text-warning">100+</div>
+                        <p class="text-neutral-600 dark:text-neutral-400 mt-2">Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Preview -->
+        <section class="py-20 md:py-32">
+            <div class="section-container">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="text-center text-lg text-neutral-600 dark:text-neutral-400 mb-12 max-w-2xl mx-auto">
+                    Showcasing my latest Salesforce solutions built with modern technologies and best practices.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Project Card 1 -->
+                    <div class="card animate-slide-up">
+                        <div class="w-full h-48 bg-gradient-to-br from-primary-500 to-accent-500 rounded-lg mb-4 flex items-center justify-center text-white text-5xl">
+                            ⚡
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Custom LWC Components</h3>
+                        <p class="text-neutral-600 dark:text-neutral-400 mb-4">
+                            Built 15+ reusable Lightning Web Components with Apex backend integration.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tech-badge">LWC</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Apex</span>
+                        </div>
+                        <a href="pages/projects.html" class="text-primary-500 dark:text-accent-400 font-medium hover:underline">View Details →</a>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="card animate-slide-up animation-delay-100">
+                        <div class="w-full h-48 bg-gradient-to-br from-accent-500 to-primary-600 rounded-lg mb-4 flex items-center justify-center text-white text-5xl">
+                            🔄
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Salesforce Automation</h3>
+                        <p class="text-neutral-600 dark:text-neutral-400 mb-4">
+                            Automated workflows using Process Builder and Flows saving 200+ hours annually.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tech-badge">Flow</span>
+                            <span class="tech-badge">Process Builder</span>
+                            <span class="tech-badge">Apex Triggers</span>
+                        </div>
+                        <a href="pages/projects.html" class="text-primary-500 dark:text-accent-400 font-medium hover:underline">View Details →</a>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="card animate-slide-up animation-delay-200">
+                        <div class="w-full h-48 bg-gradient-to-br from-primary-600 to-accent-400 rounded-lg mb-4 flex items-center justify-center text-white text-5xl">
+                            🔗
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">API Integrations</h3>
+                        <p class="text-neutral-600 dark:text-neutral-400 mb-4">
+                            RESTful API integrations connecting Salesforce with external systems.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tech-badge">REST API</span>
+                            <span class="tech-badge">Apex</span>
+                            <span class="tech-badge">Integration</span>
+                        </div>
+                        <a href="pages/projects.html" class="text-primary-500 dark:text-accent-400 font-medium hover:underline">View Details →</a>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="pages/projects.html" class="btn-primary">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Quick View -->
+        <section class="py-20 md:py-32 bg-neutral-50 dark:bg-neutral-800">
+            <div class="section-container">
+                <h2 class="section-title">Core Expertise</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div>
+                        <h3 class="text-xl font-bold mb-6 flex items-center">
+                            <span class="w-3 h-3 bg-accent-500 rounded-full mr-3"></span>
+                            Salesforce
+                        </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Lightning Web Components (LWC)
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Apex Programming
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Salesforce Flows & APIs
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Configuration & Customization
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-6 flex items-center">
+                            <span class="w-3 h-3 bg-accent-500 rounded-full mr-3"></span>
+                            Web Technologies
+                        </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                JavaScript (ES6+)
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                HTML5 & CSS3
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                REST APIs & Webhooks
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Git & GitHub
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-6 flex items-center">
+                            <span class="w-3 h-3 bg-accent-500 rounded-full mr-3"></span>
+                            Best Practices
+                        </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Object-Oriented Programming
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Test-Driven Development
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Code Review & Documentation
+                            </li>
+                            <li class="flex items-center text-neutral-700 dark:text-neutral-300">
+                                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                                Performance Optimization
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-20 md:py-32">
+            <div class="section-container text-center">
+                <h2 class="section-title mb-6">Ready to Work Together?</h2>
+                <p class="text-lg text-neutral-600 dark:text-neutral-400 mb-8 max-w-2xl mx-auto">
+                    I'm available for Salesforce development projects, consulting, and mentoring. Let's build something amazing together.
+                </p>
+                <a href="pages/contact.html" class="btn-primary">Start a Conversation</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 dark:bg-neutral-950 text-neutral-300 py-12">
+        <div class="section-container">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="font-bold text-white mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-accent-400 transition-colors">Home</a></li>
+                        <li><a href="pages/about.html" class="hover:text-accent-400 transition-colors">About</a></li>
+                        <li><a href="pages/projects.html" class="hover:text-accent-400 transition-colors">Projects</a></li>
+                        <li><a href="pages/certifications.html" class="hover:text-accent-400 transition-colors">Certifications</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="https://trailhead.salesforce.com" target="_blank" class="hover:text-accent-400 transition-colors">Trailhead</a></li>
+                        <li><a href="https://developer.salesforce.com" target="_blank" class="hover:text-accent-400 transition-colors">Developer Docs</a></li>
+                        <li><a href="https://github.com" target="_blank" class="hover:text-accent-400 transition-colors">GitHub</a></li>
+                        <li><a href="pages/contact.html" class="hover:text-accent-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Certifications</h4>
+                    <ul class="space-y-2">
+                        <li><a href="pages/certifications.html" class="hover:text-accent-400 transition-colors">Administrator</a></li>
+                        <li><a href="pages/certifications.html" class="hover:text-accent-400 transition-colors">Platform Developer I</a></li>
+                        <li><a href="pages/certifications.html" class="hover:text-accent-400 transition-colors">View All</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Connect</h4>
+                    <div class="flex gap-4">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="hover:text-accent-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-accent-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-neutral-800 pt-8 text-center text-sm">
+                <p>&copy; 2024 Salesforce Developer Portfolio. Built with HTML, CSS, and JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="fixed bottom-8 right-8 bg-primary-500 hover:bg-primary-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-40">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>
